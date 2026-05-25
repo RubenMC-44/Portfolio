@@ -1,0 +1,156 @@
+// =============================================
+// SECCIÓN PROYECTOS
+// =============================================
+
+.projects {
+  padding-block: 5rem;
+
+  @media (min-width: $bp-desktop) {
+    padding-block: 8.75rem;
+  }
+
+  // --- Cabecera de sección (título + botón) ---
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2.5rem;
+
+    @media (min-width: $bp-desktop) {
+      margin-bottom: 5rem;
+    }
+  }
+
+  &__title {
+    font-size: $font-size-l;
+    font-weight: 700;
+    line-height: 56px;
+    letter-spacing: -1.5px;
+  }
+
+  // --- Cuadrícula de proyectos ---
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+
+    @media (min-width: $bp-tablet) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3.5rem 1.5rem;
+    }
+  }
+}
+
+// --- Tarjeta de proyecto ---
+.project-card {
+  // --- Contenedor de imagen ---
+  &__image-wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 11;
+    background-color: $color-card;
+
+    // Gradientes de color por defecto (placeholders mientras no hay imágenes reales)
+    // Se pueden reemplazar con imágenes desde Figma
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.3s ease;
+  }
+
+  // --- Overlay con botones (visible en móvil siempre, en desktop solo en hover) ---
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba($color-dark, 0.75);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+
+    // En móvil/tablet el overlay es siempre visible
+    opacity: 1;
+
+    @media (min-width: $bp-desktop) {
+      // En desktop solo aparece al hacer hover
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+  }
+
+  // Hover en desktop: muestra el overlay
+  @media (min-width: $bp-desktop) {
+    &__image-wrapper:hover &__overlay,
+    &__image-wrapper:focus-within &__overlay {
+      opacity: 1;
+    }
+
+    &__image-wrapper:hover &__image {
+      opacity: 0.5;
+    }
+  }
+
+  // --- Información del proyecto ---
+  &__info {
+    margin-top: 1.25rem;
+  }
+
+  &__title {
+    font-size: $font-size-m;
+    font-weight: 700;
+    line-height: 32px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  // --- Tags de tecnologías ---
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.125rem;
+
+    li {
+      font-size: 1.125rem;  // 18px
+      color: $color-gray;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+  }
+
+  // --- Botones dentro de la tarjeta (en móvil: visibles debajo, en desktop: en overlay) ---
+  // En mobile los botones del overlay son visibles → se muestran como links inferiores
+  @media (max-width: #{$bp-desktop - 1}) {
+    &__overlay {
+      position: static;
+      background: none;
+      flex-direction: row;
+      justify-content: flex-start;
+      gap: 2rem;
+      padding-top: 1.25rem;
+    }
+
+    &__image-wrapper {
+      overflow: visible;
+    }
+
+    &__image {
+      // Restablece por si hay hover styles
+      opacity: 1 !important;
+    }
+  }
+}
+
+// --- Colores de fondo por proyecto (placeholders) ---
+// El alumno sustituirá estos por las imágenes del Figma
+.project-card:nth-child(1) .project-card__image-wrapper { background: linear-gradient(135deg, #f7a8d8 0%, #9b4bff 50%, #ffcc00 100%); }
+.project-card:nth-child(2) .project-card__image-wrapper { background: linear-gradient(135deg, #7c4bff 0%, #ff6fb7 50%, #4ee1a0 100%); }
+.project-card:nth-child(3) .project-card__image-wrapper { background: linear-gradient(135deg, #6c35de 0%, #4b6bff 100%); }
+.project-card:nth-child(4) .project-card__image-wrapper { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); }
+.project-card:nth-child(5) .project-card__image-wrapper { background: linear-gradient(135deg, #0d1b3e 0%, #1a4080 50%, #f5a623 100%); }
+.project-card:nth-child(6) .project-card__image-wrapper { background: linear-gradient(135deg, #c8a97e 0%, #8b6f47 50%, #5c4033 100%); }

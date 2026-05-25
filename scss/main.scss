@@ -1,0 +1,21 @@
+// =============================================
+// PUNTO DE ENTRADA PRINCIPAL SCSS
+// Portfolio - Tarea Entregable 4
+// =============================================
+
+// 1. Variables globales
+@import 'variables';
+
+// 2. Reset y base
+@import 'reset';
+
+// 3. Utilidades (container, sr-only, btn, logo, social-nav)
+@import 'utilities';
+
+// 4. Secciones
+@import 'header';
+@import 'hero';
+@import 'skills';
+@import 'projects';
+@import 'contact';
+@import 'footer';

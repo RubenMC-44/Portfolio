@@ -1,0 +1,73 @@
+// =============================================
+// SECCIÓN HABILIDADES (SKILLS)
+// =============================================
+
+.skills {
+  position: relative;
+  padding-block: 2.5rem;
+  border-top: 1px solid rgba($color-white, 0.15);
+  border-bottom: 1px solid rgba($color-white, 0.15);
+  overflow: hidden;
+
+  @media (min-width: $bp-tablet) {
+    padding-block: 3.25rem;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding-block: 4.5rem;
+  }
+
+  // --- Decoración rayas (esquina derecha) ---
+  &__stripes {
+    position: absolute;
+    right: -6rem;
+    bottom: -3rem;
+    width: 530px;
+    pointer-events: none;
+    opacity: 1;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem 1.25rem;
+    position: relative;
+    z-index: 1;
+
+    @media (min-width: $bp-tablet) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3.25rem 1.5rem;
+    }
+
+    @media (min-width: $bp-desktop) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3.5rem 1.5rem;
+    }
+  }
+
+  &__item {
+    // cada skill item
+  }
+
+  &__name {
+    font-size: 2rem;          // 32px en móvil
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+
+    @media (min-width: $bp-tablet) {
+      font-size: 3rem;        // 48px
+    }
+  }
+
+  &__experience {
+    color: $color-gray;
+    font-size: 1rem;
+    line-height: $line-height-body;
+    margin-top: 0.4rem;
+
+    @media (min-width: $bp-tablet) {
+      font-size: $font-size-body;
+    }
+  }
+}

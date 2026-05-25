@@ -1,0 +1,40 @@
+// =============================================
+// VARIABLES
+// =============================================
+
+// --- Colores ---
+$color-dark:    #151515;
+$color-accent:  #4EE1A0;
+$color-card:    #242424;
+$color-gray:    #D9D9D9;
+$color-white:   #FFFFFF;
+$color-error:   #FF6F5B;
+
+// --- Tipografía ---
+$font-family:   'Space Grotesk', sans-serif;
+
+// Tamaños heading XL
+$font-size-xl-mobile:  40px;
+$font-size-xl-tablet:  72px;
+$font-size-xl-desktop: 88px;
+
+// Heading L
+$font-size-l:   48px;
+
+// Heading M
+$font-size-m:   24px;
+
+// Body
+$font-size-body: 18px;
+$line-height-body: 28px;
+
+// --- Breakpoints (mobile first) ---
+$bp-tablet:  768px;
+$bp-desktop: 1024px;
+$bp-wide:    1440px;
+
+// --- Layout ---
+$container-max:    1110px;
+$container-pad-sm: 1rem;      // móvil
+$container-pad-md: 2.5rem;    // tablet
+$container-pad-lg: 0;         // desktop (max-width hace el trabajo)

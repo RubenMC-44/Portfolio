@@ -1,0 +1,173 @@
+// =============================================
+// SECCIÓN HERO
+// =============================================
+
+.hero {
+  position: relative;
+  overflow: hidden;  // contiene las decoraciones que se salen
+
+  &__container {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    padding-bottom: 5rem;
+
+    @media (min-width: $bp-tablet) {
+      grid-template-columns: 1fr auto;
+      align-items: flex-end;
+      padding-bottom: 3.5rem;
+    }
+
+    @media (min-width: $bp-desktop) {
+      grid-template-columns: 1fr auto;
+      align-items: flex-end;
+    }
+  }
+
+  // --- Imagen de perfil ---
+  &__image-wrapper {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 175px;
+    z-index: 0;
+
+    @media (min-width: $bp-tablet) {
+      position: relative;
+      width: 322px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: $bp-desktop) {
+      width: 445px;
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: auto;
+    // Si no hay imagen, muestra un bloque de color de fondo
+    min-height: 383px;
+    background: linear-gradient(180deg, #333 0%, $color-dark 100%);
+    object-fit: cover;
+    object-position: top center;
+  }
+
+  // --- Contenido de texto ---
+  &__content {
+    position: relative;
+    z-index: 1;
+    padding-top: 5rem;         // deja espacio para la foto en móvil
+
+    @media (min-width: $bp-tablet) {
+      padding-top: 0;
+      grid-column: 1;
+      grid-row: 1;
+      padding-right: 2rem;
+      align-self: flex-end;
+    }
+  }
+
+  &__title {
+    font-size: $font-size-xl-mobile;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    margin-bottom: 1.5rem;
+
+    @media (min-width: $bp-tablet) {
+      font-size: $font-size-xl-tablet;
+    }
+
+    @media (min-width: $bp-desktop) {
+      font-size: $font-size-xl-desktop;
+      line-height: 88px;
+      letter-spacing: -2.5px;
+    }
+  }
+
+  // El nombre lleva subrayado verde
+  &__name {
+    text-decoration: underline;
+    text-decoration-color: $color-accent;
+    text-underline-offset: 6px;
+  }
+
+  &__description {
+    color: $color-gray;
+    font-size: 1rem;
+    line-height: 1.625;
+    max-width: 38ch;
+    margin-bottom: 2rem;
+
+    @media (min-width: $bp-tablet) {
+      font-size: $font-size-body;
+    }
+  }
+
+  // --- Decoración: anillos concéntricos ---
+  // Visible a la izquierda en tablet, bajo la foto en desktop
+  &__rings {
+    position: absolute;
+    left: -8rem;
+    bottom: -3rem;
+    width: 530px;
+    pointer-events: none;
+    z-index: 0;
+
+    @media (min-width: $bp-tablet) {
+      left: -10rem;
+      bottom: 0;
+    }
+
+    @media (min-width: $bp-desktop) {
+      left: -9rem;
+      bottom: -6rem;
+    }
+  }
+
+  // --- Decoración: patrón de rayas en óvalo ---
+  // Esquina superior derecha
+  &__stripes {
+    position: absolute;
+    right: -5rem;
+    top: 5rem;
+    width: 530px;
+    pointer-events: none;
+    z-index: 0;
+
+    @media (min-width: $bp-tablet) {
+      right: -8rem;
+      top: 0;
+    }
+  }
+
+  // --- Círculo pequeño decorativo ---
+  &__circle {
+    display: none;
+
+    @media (min-width: $bp-tablet) {
+      display: block;
+      position: absolute;
+      right: 22%;
+      bottom: 2.5rem;
+      width: 129px;
+      height: 129px;
+      border-radius: 50%;
+      border: 1px solid $color-white;
+      opacity: 0.15;
+    }
+
+    @media (min-width: $bp-desktop) {
+      right: 28%;
+      bottom: 3.5rem;
+    }
+  }
+
+  // --- Línea separadora inferior ---
+  &__divider {
+    border: none;
+    border-top: 1px solid rgba($color-white, 0.15);
+    margin: 0;
+  }
+}
