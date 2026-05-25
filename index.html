@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Rubén Morcillo, desarrollador frontend apasionado por construir apps web accesibles." />
+  <title>Rubén Morcillo | Frontend Developer</title>
+
+  <!-- Google Fonts: Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Estilos compilados -->
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ===========================
+       CABECERA
+  =========================== -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo" aria-label="Inicio - Rubén Morcillo">rubénmorcillo</a>
+
+      <nav aria-label="Redes sociales">
+        <ul class="social-nav">
+          <li>
+            <a href="#" class="social-nav__link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+              <!-- Icono GitHub -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2。
+          </li>
+          <li>
+            <a href="#" class="social-nav__link" aria-label="Frontend Mentor" target="_blank" rel="noopener noreferrer">
+              <!-- Icono Frontend Mentor -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M13.707 2.293a1 1 0 0 1 0 1.414L7.414 10H19a1 1 0 0 1 0 2H5a1 1 0 0 1-1-1V3a1 1 0 1 1 2 0v5.586l5.293-5.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/>
+                <path fill="currentColor" d="M20 21a1 1 0 1 1-2 0v-6a1 1 0 1 1 2 0v6z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-nav__link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <!-- Icono LinkedIn -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-nav__link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+              <!-- Icono Twitter / X -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M23.954 4.569a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 0 0-8.384 4.482C7.691 8.094 4.066 6.13 1.64 3.161a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 0 1-2.228-.616v.061a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.937 4.937 0 0 0 4.604 3.417 9.868 9.868 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.054 0 13.999-7.496 13.999-13.986 0-.209 0-.42-.015-.63a9.936 9.936 0 0 0 2.46-2.548l-.047-.02z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===========================
+         HERO
+    =========================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__container">
+
+        <!-- Foto de perfil -->
+        <div class="hero__image-wrapper">
+          <img
+            src="assets/images/foto_perfil.jpg"
+            alt="Foto de Rubén Morcillo"
+            class="hero__image"
+            width="445"
+            height="720"
+          />
+        </div>
+
+        <!-- Contenido textual -->
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-heading">
+            Encantado de <br class="hide-tablet" /> Conocerte! <br />
+            Soy <span class="hero__name">Rubén Morcillo</span>.
+          </h1>
+          <p class="hero__description">
+            Con sede en Amsterdam, soy un developer full-stack apasionado en el analisis de datos
+            creando dashboards mostrando resultados y dando soluciones a otros usuarios. 
+            
+          </p>
+          <a href="#contact" class="btn">Contactame</a>
+        </div>
+
+        <!-- Decoración: círculo pequeño -->
+        <div class="hero__circle" aria-hidden="true"></div>
+
+        <!-- Decoración: anillos concéntricos (izquierda) -->
+        <div class="hero__rings" aria-hidden="true">
+          <svg viewBox="0 0 530 530" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="265" cy="265" r="133" stroke="white" stroke-opacity="0.13"/>
+            <circle cx="265" cy="265" r="198" stroke="white" stroke-opacity="0.13"/>
+            <circle cx="265" cy="265" r="265" stroke="white" stroke-opacity="0.13"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Decoración: patrón de rayas ovaladas (esquina superior derecha) -->
+      <div class="hero__stripes" aria-hidden="true">
+        <svg viewBox="0 0 530 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="265" cy="50" rx="260" ry="46" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="220" ry="38" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="180" ry="30" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="140" ry="22" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="100" ry="14" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="60"  ry="6"  stroke="white" stroke-opacity="0.1"/>
+        </svg>
+      </div>
+
+      <!-- Separador -->
+      <hr class="hero__divider container" />
+    </section>
+
+    <!-- ===========================
+         HABILIDADES
+    =========================== -->
+    <section class="skills" aria-labelledby="skills-heading">
+      <h2 class="sr-only" id="skills-heading">Mis habilidades</h2>
+
+      <!-- Decoración esquina derecha -->
+      <div class="skills__stripes" aria-hidden="true">
+        <svg viewBox="0 0 530 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="265" cy="50" rx="260" ry="46" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="220" ry="38" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="180" ry="30" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="140" ry="22" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="100" ry="14" stroke="white" stroke-opacity="0.1"/>
+          <ellipse cx="265" cy="50" rx="60"  ry="6"  stroke="white" stroke-opacity="0.1"/>
+        </svg>
+      </div>
+
+      <ul class="skills__list container">
+        <li class="skills__item">
+          <h3 class="skills__name">HTML</h3>
+          <p class="skills__experience">2 Años Experiencia</p>
+        </li>
+        <li class="skills__item">
+          <h3 class="skills__name">CSS</h3>
+          <p class="skills__experience">2 Años Experiencia</p>
+        </li>
+        <li class="skills__item">
+          <h3 class="skills__name">Javascript</h3>
+          <p class="skills__experience">4 Años Experiencia</p>
+        </li>
+        <li class="skills__item">
+          <h3 class="skills__name">Accessibility</h3>
+          <p class="skills__experience">4 Años Experiencia</p>
+        </li>
+        <li class="skills__item">
+          <h3 class="skills__name">React</h3>
+          <p class="skills__experience">3 Años Experiencia</p>
+        </li>
+        <li class="skills__item">
+          <h3 class="skills__name">Sass</h3>
+          <p class="skills__experience">3 Años Experiencia</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===========================
+         PROYECTOS
+    =========================== -->
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+
+        <div class="projects__header">
+          <h2 class="projects__title" id="projects-heading">Proyectos</h2>
+          <a href="#contact" class="btn" aria-label="Ir a la sección de contacto">Contactame</a>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- Proyecto 1: Design Portfolio -->
+          <article class="project-card" aria-label="Design Portfolio">
+            <div class="project-card__image-wrapper">
+              <!-- ⚠️  Sustituye por la imagen exportada desde Figma -->
+              <img
+                src="assets/images/Bitmap-1.jpg"
+                alt="Captura del proyecto Design Portfolio"
+                class="project-card__image"
+                width="541"
+                height="400"
+              />
+              <div class="project-card__overlay">
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Proyecto</a>
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Código</a>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <h3 class="project-card__title">Diseño de Portfolio</h3>
+              <ul class="project-card__tags" aria-label="Tecnologías utilizadas">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: E-Learning Landing Page -->
+          <article class="project-card" aria-label="E-Learning Landing Page">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/images/Bitmap2.png"
+                alt="Captura del proyecto E-Learning Landing Page"
+                class="project-card__image"
+                width="541"
+                height="400"
+              />
+              <div class="project-card__overlay">
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Proyecto</a>
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Código</a>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <h3 class="project-card__title">E-Learning Landing Page</h3>
+              <ul class="project-card__tags" aria-label="Tecnologías utilizadas">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Todo Web App -->
+          <article class="project-card" aria-label="Todo Web App">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/images/Bitmap-3.png"
+                alt="Captura del proyecto Todo Web App"
+                class="project-card__image"
+                width="541"
+                height="400"
+              />
+              <div class="project-card__overlay">
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Proyecto</a>
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Código</a>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <h3 class="project-card__title">Todo Web App</h3>
+              <ul class="project-card__tags" aria-label="Tecnologías utilizadas">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Proyecto 4: Entertainment Web App -->
+          <article class="project-card" aria-label="Entertainment Web App">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/images/Bitmap-4.png"
+                alt="Captura del proyecto Entertainment Web App"
+                class="project-card__image"
+                width="541"
+                height="400"
+              />
+              <div class="project-card__overlay">
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Proyecto</a>
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Código</a>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <h3 class="project-card__title">Entretenimiento Web App</h3>
+              <ul class="project-card__tags" aria-label="Tecnologías utilizadas">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Proyecto 5: Memory Game -->
+          <article class="project-card" aria-label="Memory Game">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/images/Bitmap-5.png"
+                alt="Captura del proyecto Memory Game"
+                class="project-card__image"
+                width="541"
+                height="400"
+              />
+              <div class="project-card__overlay">
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Proyecto</a>
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Código</a>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <h3 class="project-card__title">Juego de memoria</h3>
+              <ul class="project-card__tags" aria-label="Tecnologías utilizadas">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Proyecto 6: Art Gallery Showcase -->
+          <article class="project-card" aria-label="Art Gallery Showcase">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/images/Bitmap-6.png"
+                alt="Captura del proyecto Art Gallery Showcase"
+                class="project-card__image"
+                width="541"
+                height="400"
+              />
+              <div class="project-card__overlay">
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Proyecto</a>
+                <a href="#" class="btn project-card__btn" target="_blank" rel="noopener noreferrer">Ver Código</a>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <h3 class="project-card__title">Galería de Arte</h3>
+              <ul class="project-card__tags" aria-label="Tecnologías utilizadas">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </article>
+
+        </div><!-- /.projects__grid -->
+      </div><!-- /.container -->
+    </section>
+
+    <!-- ===========================
+         CONTACTO
+    =========================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+
+      <!-- Decoración rayas izquierda -->
+      <div class="contact__rings" aria-hidden="true">
+        <svg viewBox="0 0 530 530" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="265" cy="265" r="133" stroke="white" stroke-opacity="0.13"/>
+          <circle cx="265" cy="265" r="198" stroke="white" stroke-opacity="0.13"/>
+          <circle cx="265" cy="265" r="265" stroke="white" stroke-opacity="0.13"/>
+        </svg>
+      </div>
+
+      <div class="container contact__container">
+
+        <!-- Columna izquierda: texto -->
+        <div class="contact__info">
+          <h2 class="contact__title" id="contact-heading">Contacto</h2>
+          <p class="contact__description">
+            Me encantaría saber sobre tu proyecto y cómo podría ayudarte.
+            Por favor, completa el formulario y me pondré en contacto contigo lo antes posible.
+          </p>
+        </div>
+
+        <!-- Formulario -->
+        <form class="contact__form" id="contact-form" novalidate aria-label="Formulario de contacto">
+
+          <div class="form-group" id="group-name">
+            <label for="name" class="sr-only">Nombre completo</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-control"
+              placeholder="NAME"
+              autocomplete="name"
+              required
+              aria-required="true"
+              aria-describedby="error-name"
+            />
+            <span class="form-error-icon" aria-hidden="true">
+              <!-- Icono de error (círculo con !) -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="11" stroke="#FF6F5B" stroke-width="1.5"/>
+                <path d="M12 7v6" stroke="#FF6F5B" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="12" cy="17" r="0.75" fill="#FF6F5B" stroke="#FF6F5B" stroke-width="0.5"/>
+              </svg>
+            </span>
+            <span class="form-error-msg" id="error-name" role="alert">Perdón, formato inválido</span>
+          </div>
+
+          <div class="form-group" id="group-email">
+            <label for="email" class="sr-only">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-control"
+              placeholder="EMAIL"
+              autocomplete="email"
+              required
+              aria-required="true"
+              aria-describedby="error-email"
+            />
+            <span class="form-error-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="11" stroke="#FF6F5B" stroke-width="1.5"/>
+                <path d="M12 7v6" stroke="#FF6F5B" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="12" cy="17" r="0.75" fill="#FF6F5B" stroke="#FF6F5B" stroke-width="0.5"/>
+              </svg>
+            </span>
+            <span class="form-error-msg" id="error-email" role="alert">Perdón, formato inválido</span>
+          </div>
+
+          <div class="form-group" id="group-message">
+            <label for="message" class="sr-only">Mensaje</label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-control form-control--textarea"
+              placeholder="MESSAGE"
+              rows="4"
+              required
+              aria-required="true"
+              aria-describedby="error-message"
+            ></textarea>
+            <span class="form-error-msg" id="error-message" role="alert">Perdón, este campo es obligatorio</span>
+          </div>
+
+          <div class="form-group form-group--submit">
+            <button type="submit" class="btn">Enviar mensaje</button>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===========================
+       PIE DE PÁGINA
+  =========================== -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <a href="#" class="logo" aria-label="Inicio - Rubén Morcillo">rubenmorcillo</a>
+
+      <nav aria-label="Redes sociales">
+        <ul class="social-nav">
+          <li>
+            <a href="#" class="social-nav__link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-nav__link" aria-label="Frontend Mentor" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M13.707 2.293a1 1 0 0 1 0 1.414L7.414 10H19a1 1 0 0 1 0 2H5a1 1 0 0 1-1-1V3a1 1 0 1 1 2 0v5.586l5.293-5.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/>
+                <path fill="currentColor" d="M20 21a1 1 0 1 1-2 0v-6a1 1 0 1 1 2 0v6z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-nav__link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-nav__link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M23.954 4.569a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 0 0-8.384 4.482C7.691 8.094 4.066 6.13 1.64 3.161a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 0 1-2.228-.616v.061a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.937 4.937 0 0 0 4.604 3.417 9.868 9.868 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.054 0 13.999-7.496 13.999-13.986 0-.209 0-.42-.015-.63a9.936 9.936 0 0 0 2.46-2.548l-.047-.02z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JavaScript: validación del formulario -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
